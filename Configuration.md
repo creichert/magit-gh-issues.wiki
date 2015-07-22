@@ -16,4 +16,6 @@ $ cat ~/.gitconfig.local
 $ cat ~/.gitconfig
 [include]
         path = ~/.gitconfig.local
+
+...
 ```
